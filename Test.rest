@@ -1,0 +1,12 @@
+Conventions
+"""""""""""
+Code
+''''
+Through out this book we will be exposing snippets of code in various languages.
+They should all look something like
+
+.. sourcecode:: csharp
+
+    public void CodeLooksLikeThis()
+    {
+    }
